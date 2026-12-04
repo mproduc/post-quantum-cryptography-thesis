@@ -1,4 +1,4 @@
-# Design and implementation of a post-quantum cryptosystem
+# Design and Implementation of a Post-Quantum Cryptosystem
 
 Minor thesis, Master of Networks and Security, Monash University, 2016.
 Malek Mhedhebi, supervised by Dr Phu Le.
